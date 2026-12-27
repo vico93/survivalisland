@@ -12,6 +12,10 @@ classes/
 *.ipr
 *.iws
 
+# opencode local configuration
+.opencode/
+opencode.jsonc
+
 # vscode
 
 .settings/
