@@ -1,6 +1,5 @@
 package com.jaskarth.survivalisland.util;
 
-import net.minecraft.util.Mth;
 import org.jetbrains.annotations.NotNull;
 
 import java.lang.reflect.Array;
@@ -215,10 +214,10 @@ public class CachedQueryableGrid2D<TEntry> {
                 int subgridBaseX = firstSubgridBaseX + localGridOfSubgridsOffsetX;
                 int subgridBaseZ = firstSubgridBaseZ + localGridOfSubgridsOffsetZ;
 
-                subgridCellStartX = Mth.clamp(queryShape.cellXMin() - subgridBaseX, 0, subgridWidth - 1);
-                subgridCellStartZ = Mth.clamp(queryShape.cellZMin() - subgridBaseZ, 0, subgridWidth - 1);
-                subgridCellEndX   = Mth.clamp(queryShape.cellXMax() - subgridBaseX, 0, subgridWidth - 1);
-                subgridCellEndZ   = Mth.clamp(queryShape.cellZMax() - subgridBaseZ, 0, subgridWidth - 1);
+                subgridCellStartX = Math.clamp(queryShape.cellXMin() - subgridBaseX, 0, subgridWidth - 1);
+                subgridCellStartZ = Math.clamp(queryShape.cellZMin() - subgridBaseZ, 0, subgridWidth - 1);
+                subgridCellEndX   = Math.clamp(queryShape.cellXMax() - subgridBaseX, 0, subgridWidth - 1);
+                subgridCellEndZ   = Math.clamp(queryShape.cellZMax() - subgridBaseZ, 0, subgridWidth - 1);
 
                 subgridCellX = subgridCellStartX;
                 subgridCellZ = subgridCellStartZ;

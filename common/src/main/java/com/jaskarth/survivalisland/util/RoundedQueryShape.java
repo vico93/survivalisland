@@ -31,8 +31,8 @@ public record RoundedQueryShape(
         float zMinAroundZero = zMin - baseCellZ - subgridWidth - displacementZ;
         float xMaxAroundZero = xMax - baseCellX - displacementX;
         float zMaxAroundZero = zMax - baseCellZ - displacementZ;
-        float dx = Mth.clamp(0, xMinAroundZero, xMaxAroundZero);
-        float dz = Mth.clamp(0, zMinAroundZero, zMaxAroundZero);
+        float dx = Math.clamp(0, xMinAroundZero, xMaxAroundZero);
+        float dz = Math.clamp(0, zMinAroundZero, zMaxAroundZero);
         return dx * dx + dz * dz < circleRadius * circleRadius;
     }
 }

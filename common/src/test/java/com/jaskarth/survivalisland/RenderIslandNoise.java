@@ -82,9 +82,9 @@ public class RenderIslandNoise {
     }
 
     public static int getIntFromColor(int red, int green, int blue) {
-        red = Mth.clamp(red, 0, 255);
-        green = Mth.clamp(green, 0, 255);
-        blue = Mth.clamp(blue, 0, 255);
+        red = Math.clamp(red, 0, 255);
+        green = Math.clamp(green, 0, 255);
+        blue = Math.clamp(blue, 0, 255);
 
         red = (red << 16) & 0x00FF0000; //Shift red 16-bits and mask out other stuff
         green = (green << 8) & 0x0000FF00; //Shift green 8-bits and mask out other stuff
